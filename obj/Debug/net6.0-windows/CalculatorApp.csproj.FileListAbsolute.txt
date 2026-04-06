@@ -1,0 +1,32 @@
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.csproj.GenerateResource.cache
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.Form1.resources
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.AssemblyInfoInputs.cache
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.AssemblyInfo.cs
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.csproj.CoreCompileInputs.cache
+C:\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.exe
+C:\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.deps.json
+C:\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.runtimeconfig.json
+C:\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.dll
+C:\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.pdb
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.dll
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\refint\CalculatorApp.dll
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.pdb
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.genruntimeconfig.cache
+C:\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\ref\CalculatorApp.dll
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.exe
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.deps.json
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.runtimeconfig.json
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.dll
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\bin\Debug\net6.0-windows\CalculatorApp.pdb
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.Form1.resources
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.csproj.GenerateResource.cache
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.AssemblyInfoInputs.cache
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.AssemblyInfo.cs
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.dll
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\refint\CalculatorApp.dll
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.pdb
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\CalculatorApp.genruntimeconfig.cache
+C:\Users\Smit Pancholi\OneDrive\Desktop\Calculator App\CalculatorApp\obj\Debug\net6.0-windows\ref\CalculatorApp.dll
